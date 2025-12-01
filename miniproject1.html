@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoteRight - Voting Platform</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f5f5f5; color: #333; }
+    header { background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+    header .logo { display: flex; align-items: center; gap: 10px; }
+    header .logo .circle { width: 40px; height: 40px; background: #4f46e5; border-radius: 50%; display:flex; justify-content:center; align-items:center; color:white; font-weight:bold; }
+    nav a { margin-left: 20px; text-decoration: none; font-size: 14px; color: #333; }
+    nav .btn { background:#4f46e5; color:#fff; padding:8px 14px; border-radius:5px; }
+
+    /* HERO */
+    .hero { padding: 60px 40px; display: grid; grid-template-columns: repeat(auto-fit,minmax(300px,1fr)); gap: 40px; }
+    .hero h1 { font-size: 38px; margin-bottom: 15px; }
+    .hero p { color:#666; }
+    .hero-buttons a { display:inline-block; margin-right:15px; padding:10px 18px; border-radius:6px; font-size:14px; text-decoration:none; }
+    .primary { background:#4f46e5; color:white; }
+    .secondary { background:white; border:1px solid #ddd; color:#444; }
+
+    .hero-box { background:white; padding:25px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+    .hero-box input { width:100%; padding:10px; border:1px solid #ccc; border-radius:5px; margin-bottom:10px; }
+
+    /* CANDIDATES */
+    .section { padding: 40px; }
+    .cards { display:grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap:20px; margin-top:20px; }
+    .card { background:white; padding:20px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
+    .card h3 { margin:5px 0; }
+    .card p { font-size:14px; color:#555; }
+    .card button { margin-top:10px; padding:8px 12px; border:none; border-radius:5px; cursor:pointer; font-size:14px; }
+    .view-btn { background:#eef2ff; color:#4f46e5; }
+    .vote-btn { background:#e8f5e9; color:#2e7d32; }
+
+    /* HOW IT WORKS */
+    .how-box { background:white; padding:25px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
+
+    footer { text-align:center; padding:20px; margin-top:40px; color:#777; font-size:14px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="circle">V</div>
+    <div>
+      <strong>VoteRight</strong><br />
+      <small style="color:#777;">Secure • Accessible • Transparent</small>
+    </div>
+  </div>
+  <nav>
+    <a href="#candidates">Candidates</a>
+    <a href="#how">How it works</a>
+    <a href="miniproject2.html" class="btn">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Make your voice count</h1>
+    <p>Vote securely and easily from any device. Experience a modern, simple and accessible voting interface.</p>
+    <div class="hero-buttons" style="margin-top:20px;">
+      <a href="#candidates" class="primary">View candidates</a>
+      <a href="#how" class="secondary">Learn how it works</a>
+    </div>
+  </div>
+
+  <div class="hero-box">
+    <input type="text" placeholder="Search candidate or party" />
+    <button class="secondary" style="width:100%; padding:10px;">Quick Vote (Demo)</button>
+    <div style="margin-top:20px; font-size:14px; color:#666;">
+      <strong>Recent Activity</strong>
+      <ul>
+        <li>2,314 users registered this week</li>
+        <li>Realtime counts disabled in demo</li>
+        <li>Accessibility score: WCAG AA</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="candidates" class="section">
+  <h2>Candidates</h2>
+  <p>Select a candidate to view profile or cast your vote.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Asha Verma</h3>
+      <small>Forward Party</small>
+      <p>Focus: education & healthcare</p>
+      <button class="view-btn">View Profile</button>
+      <button class="vote-btn">Cast Vote</button>
+    </div>
+    <div class="card">
+      <h3>Rohit Sharma</h3>
+      <small>Green Alliance</small>
+      <p>Focus: environment & jobs</p>
+      <button class="view-btn">View Profile</button>
+      <button class="vote-btn">Cast Vote</button>
+    </div>
+    <div class="card">
+      <h3>Meera Patel</h3>
+      <small>Unity Front</small>
+      <p>Focus: infrastructure & small business</p>
+      <button class="view-btn">View Profile</button>
+      <button class="vote-btn">Cast Vote</button>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="section">
+  <div class="how-box">
+    <h2>How It Works</h2>
+    <ol>
+      <li>Register and verify your identity.</li>
+      <li>Login to your dashboard securely.</li>
+      <li>Select your preferred candidate.</li>
+      <li>Cast your vote and receive confirmation.</li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  © 2025 VoteRight — Demo front‑end. All sample data.
+</footer>
+
+</body>
+</html>
